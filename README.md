@@ -1,0 +1,2 @@
+# fastapi-rating
+rate it
